@@ -274,12 +274,12 @@ export default function CoverageMapCanvas({
 
   return (
     <div
-      className="relative h-full min-h-[32rem] w-full overflow-hidden rounded-[1.75rem] bg-brand-mist"
+      className="relative h-full min-h-[26rem] sm:min-h-[32rem] w-full overflow-hidden rounded-[1.75rem] bg-brand-mist"
       role="region"
       aria-label="Peta jangkauan layanan Yellow Fiber"
       aria-busy={!ready}
     >
-      <div ref={containerRef} className="h-full min-h-[32rem] w-full" />
+      <div ref={containerRef} className="h-full min-h-[26rem] sm:min-h-[32rem] w-full" />
 
       {!ready && !failed ? (
         <div className="absolute inset-0 grid place-items-center bg-brand-mist">
@@ -313,13 +313,13 @@ export default function CoverageMapCanvas({
       <button
         type="button"
         onClick={resetView}
-        className="absolute left-3 top-3 z-10 inline-flex min-h-9 items-center gap-2 rounded-full border border-brand-navy/10 bg-white/95 px-3 text-[0.68rem] font-medium text-brand-navy shadow-sm backdrop-blur"
+        className="absolute left-3 top-3 z-10 inline-flex min-h-9 items-center gap-2 rounded-full border border-brand-navy/10 bg-white/95 px-3 text-[0.68rem] font-medium text-brand-navy shadow-xs backdrop-blur"
       >
         <Icon name="locate" className="size-3.5" />
         Seluruh Indonesia
       </button>
 
-      <div className="pointer-events-none absolute inset-x-0 top-0 h-16 bg-gradient-to-b from-white/30 to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-16 bg-linear-to-b from-white/30 to-transparent" />
     </div>
   );
 }

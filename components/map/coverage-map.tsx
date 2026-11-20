@@ -11,7 +11,7 @@ const MapCanvas = dynamic(() => import("@/components/map/coverage-map-canvas"), 
 
 function MapSkeleton() {
   return (
-    <div className="relative h-full min-h-[32rem] w-full overflow-hidden rounded-[1.75rem] bg-brand-mist">
+    <div className="relative h-full min-h-[26rem] sm:min-h-[32rem] w-full overflow-hidden rounded-[1.75rem] bg-brand-mist">
       <div className="absolute inset-0 dot-grid opacity-40" />
       <div className="absolute left-3 top-3 h-9 w-36 rounded-full bg-white/80" />
       <div className="absolute inset-0 grid place-items-center">

@@ -178,7 +178,7 @@ export function CoverageChecker({ provinces }: { provinces: ProvinceOption[] }) 
   return (
     <div
       id="cek-lokasi"
-      className="glass-light-strong scroll-mt-28 rounded-[1.65rem] p-5 sm:p-6"
+      className="@container glass-light-strong scroll-mt-28 rounded-[1.65rem] p-5 sm:p-6"
     >
       <div className="contents">
         <div className="flex items-start justify-between gap-4">
@@ -195,7 +195,7 @@ export function CoverageChecker({ provinces }: { provinces: ProvinceOption[] }) 
         </div>
 
         <form onSubmit={handleSubmit} className="mt-5 space-y-3" noValidate>
-          <div className="grid gap-3 xl:grid-cols-2">
+          <div className="grid gap-3 @min-[21rem]:grid-cols-2">
             <div>
               <label
                 htmlFor="province"
@@ -208,7 +208,7 @@ export function CoverageChecker({ provinces }: { provinces: ProvinceOption[] }) 
                 value={provinceCode}
                 onChange={(event) => void handleProvinceChange(event.target.value)}
                 onFocus={() => void loadRegions()}
-                className="field-select min-h-12 w-full rounded-xl border border-brand-navy/10 bg-white px-3.5 pr-10 text-sm text-brand-ink outline-none transition-colors focus:border-brand-cyan"
+                className="field-select min-h-12 w-full rounded-xl border border-brand-navy/10 bg-white px-3.5 pr-10 text-sm text-brand-ink outline-hidden transition-colors focus:border-brand-cyan"
               >
                 <option value="">Pilih provinsi</option>
                 {provinces.map((province) => (
@@ -231,7 +231,7 @@ export function CoverageChecker({ provinces }: { provinces: ProvinceOption[] }) 
                 value={cityCode}
                 onChange={(event) => handleCityChange(event.target.value)}
                 disabled={!provinceCode || loadingCities}
-                className="field-select min-h-12 w-full rounded-xl border border-brand-navy/10 bg-white px-3.5 pr-10 text-sm text-brand-ink outline-none transition-colors focus:border-brand-cyan disabled:cursor-not-allowed disabled:opacity-55"
+                className="field-select min-h-12 w-full rounded-xl border border-brand-navy/10 bg-white px-3.5 pr-10 text-sm text-brand-ink outline-hidden transition-colors focus:border-brand-cyan disabled:cursor-not-allowed disabled:opacity-55"
               >
                 <option value="">
                   {loadingCities ? "Memuat kota..." : "Pilih kota/kabupaten"}
@@ -251,7 +251,7 @@ export function CoverageChecker({ provinces }: { provinces: ProvinceOption[] }) 
             </p>
           ) : null}
 
-          <div className="grid gap-2.5 xl:grid-cols-[1.1fr_1fr]">
+          <div className="grid gap-2.5 @min-[21rem]:grid-cols-[1.1fr_1fr]">
             <SpecularButton
               type="submit"
               size="md"
@@ -299,7 +299,7 @@ export function CoverageChecker({ provinces }: { provinces: ProvinceOption[] }) 
               className={cn(
                 "mt-3 rounded-xl border px-3 py-2 text-xs leading-5",
                 geoState === "error"
-                  ? "border-[#ffcc03]/40 bg-[#ffcc03]/15 text-brand-navy"
+                  ? "border-brand-yellow/40 bg-brand-yellow/15 text-brand-navy"
                   : "border-brand-cyan/25 bg-brand-mist/50 text-brand-navy"
               )}
             >
@@ -323,7 +323,7 @@ export function CoverageChecker({ provinces }: { provinces: ProvinceOption[] }) 
           ) : null}
 
           {status === "error" ? (
-            <div className="mt-4 rounded-2xl border border-[#ffcc03]/40 bg-[#ffcc03]/15 p-4 text-sm leading-6 text-brand-navy">
+            <div className="mt-4 rounded-2xl border border-brand-yellow/40 bg-brand-yellow/15 p-4 text-sm leading-6 text-brand-navy">
               {errorMessage}
             </div>
           ) : null}
@@ -332,12 +332,12 @@ export function CoverageChecker({ provinces }: { provinces: ProvinceOption[] }) 
             <div
               ref={resultRef}
               tabIndex={-1}
-              className="mt-4 rounded-2xl border border-brand-navy/10 bg-white p-4 text-brand-ink outline-none"
+              className="mt-4 rounded-2xl border border-brand-navy/10 bg-white p-4 text-brand-ink outline-hidden"
             >
               {result.status === "available" ? (
                 <>
                   <div className="flex items-start justify-between gap-3">
-                    <div>
+                    <div className="min-w-0">
                       <p className="text-sm font-semibold text-brand-navy">
                         {result.city.type} {result.city.shortName}
                       </p>
@@ -345,7 +345,7 @@ export function CoverageChecker({ provinces }: { provinces: ProvinceOption[] }) 
                         {result.city.provinceName} · {result.city.homepass.toLocaleString("id-ID")} homepass
                       </p>
                     </div>
-                    <Badge variant="yellow">Tersedia</Badge>
+                    <Badge variant="yellow" className="shrink-0">Tersedia</Badge>
                   </div>
 
                   <p className="mt-4 text-xs text-brand-slate">Harga mulai dari</p>
@@ -357,11 +357,11 @@ export function CoverageChecker({ provinces }: { provinces: ProvinceOption[] }) 
                   <div className="mt-3 divide-y divide-brand-navy/10 border-y border-brand-navy/10">
                     {result.plans.map((plan) => (
                       <div key={plan.id} className="flex items-center justify-between gap-3 py-2.5 text-sm">
-                        <span className="flex items-center gap-2 text-brand-ink">
+                        <span className="flex min-w-0 items-center gap-2 text-brand-ink">
                           {plan.name}
                           {plan.popular ? <Badge variant="soft">Populer</Badge> : null}
                         </span>
-                        <span className="font-medium text-brand-navy">
+                        <span className="shrink-0 font-medium text-brand-navy">
                           {formatCurrency(plan.price)}
                         </span>
                       </div>
@@ -383,13 +383,13 @@ export function CoverageChecker({ provinces }: { provinces: ProvinceOption[] }) 
               ) : (
                 <>
                   <div className="flex items-start justify-between gap-3">
-                    <div>
+                    <div className="min-w-0">
                       <p className="text-sm font-semibold text-brand-navy">
                         {result.city.type} {result.city.shortName}
                       </p>
                       <p className="mt-0.5 text-xs text-brand-slate">{result.city.provinceName}</p>
                     </div>
-                    <Badge variant="soft">Segera hadir</Badge>
+                    <Badge variant="soft" className="shrink-0">Segera hadir</Badge>
                   </div>
                   <p className="mt-3 text-sm leading-6 text-brand-slate">{result.message}</p>
                   <Link

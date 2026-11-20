@@ -8,9 +8,9 @@
   --color-brand-yellow: #ffcc03;
   --color-brand-cyan: #00abe4;
   --color-brand-blue: #3d8ac9;
-  --color-brand-blue-strong: #1f3d63;
-  --color-brand-navy: #1f3d63;
-  --color-brand-deep: #1f3d63;
+  --color-brand-blue-strong: #0142b3;
+  --color-brand-navy: #0142b3;
+  --color-brand-deep: #0142b3;
   --color-brand-mist: #dbe8f1;
   --color-brand-cloud: #f3f4f6;
   --color-brand-slate: #5b6675;
@@ -25,11 +25,12 @@
 }
 
 :root {
+  --header-height: 4.5rem;
   --background: #ffffff;
-  --foreground: #1f3d63;
+  --foreground: #0142b3;
   --muted: #5b6675;
   --line: #e2e8ef;
-  --focus: #1f3d63;
+  --focus: #0142b3;
   color-scheme: light;
 }
 
@@ -39,7 +40,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 7rem;
+  scroll-padding-top: calc(var(--header-height) + 1.5rem);
   background: var(--background);
 }
 

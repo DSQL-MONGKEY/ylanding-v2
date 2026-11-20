@@ -3,7 +3,7 @@ import type { ButtonHTMLAttributes, ReactNode } from "react";
 import { cn } from "@/lib/format";
 import { Icon } from "@/components/ui/icon";
 
-type Variant = "primary" | "outline" | "glass" | "ghost";
+type Variant = "primary" | "outline" | "white" | "glass" | "ghost";
 type Size = "sm" | "md" | "lg";
 
 const base =
@@ -13,7 +13,9 @@ const variants: Record<Variant, string> = {
   primary:
     "bg-brand-yellow text-brand-deep shadow-[0_16px_35px_-22px_rgba(255,204,3,0.9)] hover:brightness-95",
   outline:
-    "glass-control-light !border-brand-navy/15 text-brand-navy hover:!border-brand-cyan/40 hover:bg-white/80",
+    "border border-brand-navy/15 bg-white/80 text-brand-navy backdrop-blur-sm hover:border-brand-cyan/40 hover:bg-white",
+  white:
+    "border border-brand-navy/15 bg-white text-brand-navy shadow-[0_10px_24px_-18px_rgba(31,61,99,0.28)] hover:bg-brand-cloud",
   glass:
     "glass-control text-white hover:bg-white/15 hover:border-white/30 focus-visible:outline-brand-yellow",
   ghost: "text-brand-navy hover:bg-brand-navy/[0.06]"

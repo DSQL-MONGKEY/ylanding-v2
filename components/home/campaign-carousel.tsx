@@ -150,7 +150,7 @@ export function CampaignCarousel() {
               setFocused(false);
             }
           }}
-          className="glass-light rounded-[2rem] p-2 outline-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-navy sm:p-3"
+          className="@container glass-light rounded-[2rem] p-2 outline-hidden focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-navy sm:p-3"
         >
           <div className="flex items-center justify-between gap-3 px-2 pb-2.5 pt-1 sm:px-3">
             <div className="flex min-w-0 items-center gap-3">
@@ -224,7 +224,7 @@ export function CampaignCarousel() {
               >
                 <BrandCurves
                   tone="light"
-                  className="absolute -bottom-24 -right-16 hidden h-[21rem] w-[31rem] opacity-80 sm:block sm:-bottom-28 sm:-right-20 sm:h-[25rem] sm:w-[38rem]"
+                  className="absolute -bottom-24 -right-16 hidden h-[21rem] w-[31rem] opacity-80 @min-[36rem]:block @min-[36rem]:-bottom-28 @min-[36rem]:-right-20 @min-[36rem]:h-[25rem] @min-[36rem]:w-[38rem]"
                 />
 
                 <div className="relative z-10 flex h-full w-full items-center justify-between gap-6 p-4 sm:p-6 lg:p-8">
@@ -253,7 +253,7 @@ export function CampaignCarousel() {
                     </div>
                   </div>
 
-                  <div className="relative hidden shrink-0 lg:block">
+                  <div className="relative hidden shrink-0 @min-[56rem]:block">
                     <div className="flex h-28 w-36 flex-col items-center justify-center rounded-[1.35rem] border border-brand-mist bg-white/75 px-4 text-center shadow-[0_18px_40px_-28px_rgba(31,61,99,0.4)] backdrop-blur-sm">
                       <p className="text-[2.4rem] font-semibold leading-none tracking-[-0.06em] text-brand-navy">
                         {campaign.metric}

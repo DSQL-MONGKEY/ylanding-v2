@@ -52,7 +52,7 @@ export default function PromoPage() {
             <div className="pointer-events-none absolute inset-0 fiber-grid opacity-[0.12]" />
             <div className="relative">
               <div className="flex flex-wrap items-center gap-2">
-                <Badge variant="outline" className="!bg-white">{featured.highlight}</Badge>
+                <Badge variant="white">{featured.highlight}</Badge>
                 <span className="text-xs font-medium">{featured.validity}</span>
               </div>
               <h2 className="mt-6 max-w-2xl text-balance text-[clamp(2.3rem,5vw,4.3rem)] font-semibold leading-[0.96] tracking-[-0.06em]">
@@ -62,7 +62,7 @@ export default function PromoPage() {
                 {featured.description}
               </p>
               <div className="mt-7 flex flex-wrap items-center gap-3">
-                <ButtonLink href="/#cek-lokasi" variant="outline" size="md" icon="arrow-right" className="!bg-white">
+                <ButtonLink href="/#cek-lokasi" variant="white" size="md" icon="arrow-right">
                   Klaim promo
                 </ButtonLink>
                 <span className="rounded-full border border-brand-deep/15 px-4 py-2 text-xs font-medium">

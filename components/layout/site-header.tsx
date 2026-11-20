@@ -48,7 +48,7 @@ export function SiteHeader() {
           scrolled && "shadow-[0_18px_45px_-38px_rgba(31,61,99,0.35)]"
         )}
       >
-        <div className="container-page flex h-[4.5rem] items-center justify-between gap-5">
+        <div className="container-page flex h-[var(--header-height)] items-center justify-between gap-5">
           <Logo className="h-6 w-auto sm:h-8" eager preload />
 
           <nav aria-label="Navigasi utama" className="hidden items-center gap-1 xl:flex">
@@ -151,7 +151,7 @@ export function SiteHeader() {
         className="fixed inset-y-0 right-0 left-auto m-0 h-dvh max-h-none w-full max-w-[27rem] overscroll-contain border-l border-brand-mist bg-white p-0 text-brand-navy shadow-2xl backdrop:bg-brand-deep/40 backdrop:backdrop-blur-md"
       >
         <div className="flex h-full flex-col">
-          <div className="flex h-[4.5rem] items-center justify-between border-b border-brand-mist px-5">
+          <div className="flex h-[var(--header-height)] items-center justify-between border-b border-brand-mist px-5">
             <span onClick={() => setMenuOpen(false)}>
               {menuOpen ? (
                 <Logo className="h-6 w-auto" />
@@ -201,7 +201,7 @@ export function SiteHeader() {
             </nav>
           </div>
 
-          <div className="border-t border-brand-mist p-5">
+          <div className="border-t border-brand-mist p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))]">
             <div className="mb-3 flex items-center justify-center gap-5 text-xs font-medium text-brand-slate">
               {utilityLinks.map((link) => (
                 <Link

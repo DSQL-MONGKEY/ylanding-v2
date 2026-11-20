@@ -47,7 +47,7 @@ export function SiteFooter() {
             </div>
           </div>
 
-          <div className="grid gap-10 sm:grid-cols-3">
+          <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
             {footerColumns.map((column) => (
               <div key={column.title}>
                 <h2 className="text-sm font-medium text-brand-navy">{column.title}</h2>

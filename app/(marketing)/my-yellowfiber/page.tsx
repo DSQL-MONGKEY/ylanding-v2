@@ -23,7 +23,7 @@ const benefits = [
 
 export default function PortalPage() {
   return (
-    <section className="relative overflow-hidden bg-brand-canvas pb-20 pt-28 sm:pt-32">
+    <section className="relative overflow-hidden bg-brand-canvas pb-20 pt-[calc(var(--header-height)+2rem)] sm:pt-[calc(var(--header-height)+2.5rem)]">
       <Container className="relative">
         <div className="grid gap-5 lg:grid-cols-[0.95fr_1.05fr] lg:items-stretch">
           <div className="glass-light relative overflow-hidden rounded-[2rem] p-7 sm:p-10">

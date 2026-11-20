@@ -23,7 +23,7 @@ export function PageHero({
   return (
     <section
       className={cn(
-        "relative overflow-hidden border-b border-brand-navy/10 bg-brand-canvas pb-16 pt-28 sm:pb-20 sm:pt-32",
+        "relative overflow-hidden border-b border-brand-navy/10 bg-brand-canvas pb-[clamp(3.5rem,7vw,5rem)] pt-[calc(var(--header-height)+clamp(2rem,5vw,4rem))]",
         className
       )}
     >
@@ -52,7 +52,7 @@ export function PageHero({
         {kicker ? (
           <p className="mb-4 text-sm font-medium text-brand-blue-strong">{kicker}</p>
         ) : null}
-        <h1 className="max-w-4xl text-balance text-[clamp(2.6rem,6vw,5rem)] font-semibold leading-[0.98] tracking-[-0.055em] text-brand-navy">
+        <h1 className="max-w-4xl text-balance text-[clamp(2.3rem,6vw,5rem)] font-semibold leading-[0.98] tracking-[-0.055em] text-brand-navy">
           {title}
         </h1>
         {description ? (

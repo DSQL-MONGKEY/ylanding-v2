@@ -91,7 +91,7 @@ export function ContactForm() {
             autoComplete="name"
             aria-invalid={Boolean(errors.name)}
             aria-describedby={errors.name ? "name-error" : undefined}
-            className="min-h-11 w-full rounded-xl border border-brand-navy/15 bg-white px-3.5 text-sm text-brand-ink outline-none focus:border-brand-cyan"
+            className="min-h-11 w-full rounded-xl border border-brand-navy/15 bg-white px-3.5 text-sm text-brand-ink outline-hidden focus:border-brand-cyan"
             placeholder="Nama Anda"
           />
           {errors.name ? <p id="name-error" role="alert" className="mt-1.5 text-xs font-medium text-brand-navy">{errors.name}</p> : null}
@@ -107,7 +107,7 @@ export function ContactForm() {
             autoComplete="email"
             aria-invalid={Boolean(errors.email)}
             aria-describedby={errors.email ? "email-error" : undefined}
-            className="min-h-11 w-full rounded-xl border border-brand-navy/15 bg-white px-3.5 text-sm text-brand-ink outline-none focus:border-brand-cyan"
+            className="min-h-11 w-full rounded-xl border border-brand-navy/15 bg-white px-3.5 text-sm text-brand-ink outline-hidden focus:border-brand-cyan"
             placeholder="nama@email.com"
           />
           {errors.email ? <p id="email-error" role="alert" className="mt-1.5 text-xs font-medium text-brand-navy">{errors.email}</p> : null}
@@ -121,7 +121,7 @@ export function ContactForm() {
             name="phone"
             type="tel"
             autoComplete="tel"
-            className="min-h-11 w-full rounded-xl border border-brand-navy/15 bg-white px-3.5 text-sm text-brand-ink outline-none focus:border-brand-cyan"
+            className="min-h-11 w-full rounded-xl border border-brand-navy/15 bg-white px-3.5 text-sm text-brand-ink outline-hidden focus:border-brand-cyan"
             placeholder="08xx xxxx xxxx"
           />
         </div>
@@ -134,7 +134,7 @@ export function ContactForm() {
             name="topic"
             aria-invalid={Boolean(errors.topic)}
             aria-describedby={errors.topic ? "topic-error" : undefined}
-            className="field-select min-h-11 w-full rounded-xl border border-brand-navy/15 bg-white px-3.5 pr-9 text-sm text-brand-ink outline-none focus:border-brand-cyan"
+            className="field-select min-h-11 w-full rounded-xl border border-brand-navy/15 bg-white px-3.5 pr-9 text-sm text-brand-ink outline-hidden focus:border-brand-cyan"
           >
             <option value="">Pilih topik</option>
             {topics.map((topic) => (
@@ -155,7 +155,7 @@ export function ContactForm() {
           rows={5}
           aria-invalid={Boolean(errors.message)}
           aria-describedby={errors.message ? "message-error" : undefined}
-          className="w-full resize-y rounded-xl border border-brand-navy/15 bg-white px-3.5 py-3 text-sm leading-6 text-brand-ink outline-none focus:border-brand-cyan"
+          className="w-full resize-y rounded-xl border border-brand-navy/15 bg-white px-3.5 py-3 text-sm leading-6 text-brand-ink outline-hidden focus:border-brand-cyan"
           placeholder="Ceritakan kebutuhan atau kendala Anda."
         />
         {errors.message ? <p id="message-error" role="alert" className="mt-1.5 text-xs font-medium text-brand-navy">{errors.message}</p> : null}

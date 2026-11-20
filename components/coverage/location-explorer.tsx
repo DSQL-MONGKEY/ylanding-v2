@@ -276,7 +276,7 @@ export function LocationExplorer({
               id="map-province"
               value={provinceCode}
               onChange={(event) => void handleProvinceChange(event.target.value)}
-              className="field-select min-h-11 w-full rounded-xl border border-brand-navy/15 bg-white px-3 pr-9 text-sm text-brand-ink outline-none focus:border-brand-cyan"
+              className="field-select min-h-11 w-full rounded-xl border border-brand-navy/15 bg-white px-3 pr-9 text-sm text-brand-ink outline-hidden focus:border-brand-cyan"
             >
               <option value="">Pilih provinsi</option>
               {provinces.map((province) => (
@@ -298,7 +298,7 @@ export function LocationExplorer({
                 setSearchMessage("");
               }}
               disabled={!provinceCode || loadingCities}
-              className="field-select min-h-11 w-full rounded-xl border border-brand-navy/15 bg-white px-3 pr-9 text-sm text-brand-ink outline-none focus:border-brand-cyan disabled:cursor-not-allowed disabled:opacity-55"
+              className="field-select min-h-11 w-full rounded-xl border border-brand-navy/15 bg-white px-3 pr-9 text-sm text-brand-ink outline-hidden focus:border-brand-cyan disabled:cursor-not-allowed disabled:opacity-55"
             >
               <option value="">{loadingCities ? "Memuat kota..." : "Pilih kota/kabupaten"}</option>
               {cities.map((city) => (
@@ -348,15 +348,15 @@ export function LocationExplorer({
 
         <div className="mt-5 grid grid-cols-3 gap-2 border-t border-brand-navy/10 pt-4">
           <div>
-            <p className="text-lg font-semibold tracking-[-0.04em] text-brand-navy">{stats.cities}</p>
+            <p className="text-base font-semibold tracking-[-0.04em] tabular-nums text-brand-navy sm:text-lg">{stats.cities}</p>
             <p className="mt-0.5 text-[0.62rem] leading-4 text-brand-slate">Kota/kabupaten</p>
           </div>
           <div>
-            <p className="text-lg font-semibold tracking-[-0.04em] text-brand-navy">38</p>
+            <p className="text-base font-semibold tracking-[-0.04em] tabular-nums text-brand-navy sm:text-lg">38</p>
             <p className="mt-0.5 text-[0.62rem] leading-4 text-brand-slate">Provinsi</p>
           </div>
           <div>
-            <p className="text-lg font-semibold tracking-[-0.04em] text-brand-navy">
+            <p className="text-base font-semibold tracking-[-0.04em] tabular-nums text-brand-navy sm:text-lg">
               {formatNumber(stats.homepass)}
             </p>
             <p className="mt-0.5 text-[0.62rem] leading-4 text-brand-slate">Homepass</p>
@@ -364,9 +364,9 @@ export function LocationExplorer({
         </div>
       </div>
 
-      <div ref={mapSectionRef} className="relative min-h-[32rem] lg:col-start-2 lg:row-start-1 lg:row-span-2">
+      <div ref={mapSectionRef} className="relative min-h-[26rem] sm:min-h-[32rem] lg:col-start-2 lg:row-start-1 lg:row-span-2">
         <CoverageMap points={points} selected={selected} onSelect={handleMapSelect} />
-        <div className="pointer-events-none absolute bottom-3 left-3 z-10 hidden items-center gap-2 rounded-full border border-brand-navy/10 bg-white/90 px-3 py-1.5 text-[0.68rem] font-medium text-brand-slate shadow-sm backdrop-blur sm:flex">
+        <div className="pointer-events-none absolute bottom-3 left-3 z-10 hidden items-center gap-2 rounded-full border border-brand-navy/10 bg-white/90 px-3 py-1.5 text-[0.68rem] font-medium text-brand-slate shadow-xs backdrop-blur sm:flex">
           <span className="size-2 rounded-full bg-brand-yellow ring-2 ring-brand-navy/20" aria-hidden="true" />
           Area tercover
         </div>

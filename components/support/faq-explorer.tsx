@@ -28,7 +28,7 @@ export function FaqExplorer({ faqs }: { faqs: FaqItem[] }) {
   return (
     <div>
       <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
-        <div className="relative w-full max-w-md">
+        <div className="relative w-full max-w-md lg:max-w-sm">
           <label htmlFor="faq-search" className="sr-only">
             Cari pertanyaan
           </label>
@@ -39,11 +39,11 @@ export function FaqExplorer({ faqs }: { faqs: FaqItem[] }) {
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             placeholder="Cari topik, misalnya tagihan atau WiFi"
-            className="min-h-11 w-full rounded-full border border-brand-navy/15 bg-white pl-10 pr-4 text-sm text-brand-ink outline-none transition-colors placeholder:text-brand-slate/70 focus:border-brand-cyan"
+            className="min-h-11 w-full rounded-full border border-brand-navy/15 bg-white pl-10 pr-4 text-sm text-brand-ink outline-hidden transition-colors placeholder:text-brand-slate/70 focus:border-brand-cyan"
           />
         </div>
 
-        <div className="flex flex-wrap gap-2 lg:flex-nowrap">
+        <div className="flex flex-wrap gap-2">
           {faqCategories.map((item) => (
             <button
               key={item}

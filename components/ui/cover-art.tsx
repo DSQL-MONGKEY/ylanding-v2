@@ -124,7 +124,7 @@ export function CoverArt({
       )}
     >
       <Pattern variant={variant} />
-      <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-brand-deep/20 to-transparent" />
+      <div className="absolute inset-x-0 bottom-0 h-20 bg-linear-to-t from-brand-deep/20 to-transparent" />
     </div>
   );
 }

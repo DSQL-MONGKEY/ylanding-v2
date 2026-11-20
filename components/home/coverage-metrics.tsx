@@ -42,7 +42,7 @@ export function CoverageMetrics() {
             <div className="relative overflow-hidden border-b border-brand-navy/10 p-7 sm:p-9 lg:border-b-0 lg:border-r">
               <span className="absolute left-0 top-0 h-full w-1 bg-brand-yellow" aria-hidden="true" />
               <p className="text-sm font-medium text-brand-slate">Homepass terpasang</p>
-              <p className="mt-2 text-[clamp(3.2rem,6vw,5.7rem)] font-semibold leading-none tracking-[-0.07em] text-brand-navy">
+              <p className="mt-2 text-[clamp(2.6rem,7vw,5.7rem)] font-semibold leading-none tracking-[-0.07em] tabular-nums text-brand-navy">
                 <MetricCounter value={coverageStats.homepass} />
               </p>
               <p className="mt-4 max-w-sm text-sm leading-6 text-brand-slate">
@@ -61,7 +61,7 @@ export function CoverageMetrics() {
                   key={metric.label}
                   className="border-b border-brand-navy/10 px-7 py-6 last:border-b-0 sm:border-b-0 sm:border-l sm:first:border-l-0 sm:px-6 sm:py-7 lg:border-b lg:border-l-0 lg:px-8 lg:first:border-b"
                 >
-                  <p className="text-[clamp(1.9rem,3.2vw,2.7rem)] font-semibold leading-none tracking-[-0.055em] text-brand-navy">
+                  <p className="text-[clamp(1.8rem,3.2vw,2.7rem)] font-semibold leading-none tracking-[-0.055em] tabular-nums text-brand-navy">
                     <MetricCounter value={metric.value} />
                   </p>
                   <p className="mt-3 text-sm font-medium text-brand-navy">{metric.label}</p>

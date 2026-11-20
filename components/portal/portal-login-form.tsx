@@ -51,7 +51,7 @@ export function PortalLoginForm() {
             id="identity"
             name="identity"
             autoComplete="username"
-            className="min-h-12 w-full rounded-xl border border-brand-navy/15 bg-white px-3.5 text-sm text-brand-ink outline-none transition-colors focus:border-brand-cyan"
+            className="min-h-12 w-full rounded-xl border border-brand-navy/15 bg-white px-3.5 text-sm text-brand-ink outline-hidden transition-colors focus:border-brand-cyan"
             placeholder="Contoh: YF-00123456"
           />
         </div>
@@ -72,7 +72,7 @@ export function PortalLoginForm() {
             name="password"
             type="password"
             autoComplete="current-password"
-            className="min-h-12 w-full rounded-xl border border-brand-navy/15 bg-white px-3.5 text-sm text-brand-ink outline-none transition-colors focus:border-brand-cyan"
+            className="min-h-12 w-full rounded-xl border border-brand-navy/15 bg-white px-3.5 text-sm text-brand-ink outline-hidden transition-colors focus:border-brand-cyan"
             placeholder="Masukkan kata sandi"
           />
         </div>

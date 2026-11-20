@@ -114,7 +114,7 @@ export function ProductShowcase() {
           >
             <BrandCurves
               tone="light"
-              className="absolute -bottom-36 -right-28 h-[20rem] w-[28rem] opacity-30"
+              className="absolute -bottom-36 -right-28 hidden h-[20rem] w-[28rem] opacity-30 sm:block"
             />
 
             <div className="relative flex items-center justify-between gap-4">
@@ -141,7 +141,7 @@ export function ProductShowcase() {
               ))}
             </ul>
 
-            <div className="relative mt-auto grid gap-3 pt-8 sm:grid-cols-2">
+            <div className="relative mt-auto grid gap-3 pt-8 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
               <ButtonLink href="/produk#business" variant="outline" size="md" icon="arrow-right">
                 Pelajari Business
               </ButtonLink>

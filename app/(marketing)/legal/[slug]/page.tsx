@@ -37,7 +37,7 @@ export default async function LegalPage({
   if (!document) notFound();
 
   return (
-    <article className="bg-brand-canvas pb-20 pt-28 sm:pt-32">
+    <article className="bg-brand-canvas pb-20 pt-[calc(var(--header-height)+2rem)] sm:pt-[calc(var(--header-height)+2.5rem)]">
       <Container>
         <nav aria-label="Breadcrumb" className="mb-8">
           <ol className="flex flex-wrap items-center gap-2 text-sm text-brand-slate">

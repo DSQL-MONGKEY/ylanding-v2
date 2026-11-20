@@ -5,6 +5,7 @@ const variants = {
   yellow: "bg-brand-yellow text-brand-navy",
   soft: "bg-brand-yellow/20 text-brand-navy",
   outline: "border border-brand-navy/15 bg-white/70 text-brand-navy",
+  white: "border border-brand-navy/15 bg-white text-brand-navy",
   dark: "border border-white/15 bg-white/10 text-brand-mist"
 };
 
