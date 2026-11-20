@@ -224,7 +224,7 @@ export function CampaignCarousel() {
               >
                 <BrandCurves
                   tone="light"
-                  className="absolute -bottom-24 -right-16 hidden h-[21rem] w-[31rem] opacity-80 @min-[36rem]:block @min-[36rem]:-bottom-28 @min-[36rem]:-right-20 @min-[36rem]:h-[25rem] @min-[36rem]:w-[38rem]"
+                  className="absolute -bottom-24 -right-16 hidden h-[21rem] w-[31rem] opacity-80 @min-[34rem]:block @min-[34rem]:-bottom-28 @min-[34rem]:-right-20 @min-[34rem]:h-[25rem] @min-[34rem]:w-[38rem]"
                 />
 
                 <div className="relative z-10 flex h-full w-full items-center justify-between gap-6 p-4 sm:p-6 lg:p-8">
