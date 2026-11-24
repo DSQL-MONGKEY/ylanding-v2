@@ -1,4 +1,3 @@
-
 export const company = {
   name: "Yellow Fiber",
   legalName: "PT. Bina Solusi Sejahtera",
