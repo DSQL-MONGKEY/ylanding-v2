@@ -12,6 +12,7 @@ export const company = {
   supportHours: "24 jam untuk gangguan jaringan"
 };
 
+
 export const utilityLinks = [
   { label: "Pusat Kontak", href: "/kontak" },
   { label: "MyYellowFiber", href: "/my-yellowfiber" }
