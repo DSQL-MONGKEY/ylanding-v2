@@ -24,7 +24,7 @@ const secondaryMetrics = [
 
 export function CoverageMetrics() {
   return (
-    <section id="jangkauan" className="relative overflow-hidden bg-brand-canvas section-shell">
+    <section id="jangkauan" className="relative overflow-hidden bg-transparent section-shell">
       <Container className="relative">
         <SectionHeading
           kicker="Jangkauan"

@@ -53,6 +53,12 @@ This produces:
 
 The tagline is always rendered as separate text, never as part of the logo image. The wordmark variant is derived from the supplied PNG through alpha processing, preserving the original yellow/cyan lettering rather than redrawing it.
 
+The hero and decorative UI ribbons are sourced from `assets/brand/cover-visual.svg`:
+
+- `assets/brand/cover-visual.svg` — editable source artwork.
+- `public/brand/cover-visual.svg` — cleaned runtime asset with brand-aligned yellow/cyan and the original orange accents.
+- `bun run assets:cover` regenerates the runtime SVG from the source.
+
 Brand rules applied in the UI: wordmark-only logo, separate “Beyond Every / Connection” tagline, yellow logo on dark or white surfaces without extra dark plaques, fluid ribbon curves instead of orbit rings, and Poppins typography. Base navigation/control surfaces use the yellow primary color on a white header; the hero console and 404 art remain navy so the colored wordmark stays legible.
 
 ## Coverage data

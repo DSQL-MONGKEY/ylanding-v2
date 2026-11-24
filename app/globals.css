@@ -7,7 +7,7 @@
   --color-brand-canvas: #ffffff;
   --color-brand-yellow: #ffcc03;
   --color-brand-cyan: #00abe4;
-  --color-brand-blue: #3d8ac9;
+  --color-brand-blue: #1babe2;
   --color-brand-blue-strong: #0142b3;
   --color-brand-navy: #0142b3;
   --color-brand-deep: #0142b3;
@@ -325,6 +325,21 @@ summary {
   animation: hero-rise 800ms cubic-bezier(0.22, 1, 0.36, 1) 120ms both;
 }
 
+.cover-visual-drift {
+  animation: cover-visual-drift 30s ease-in-out infinite alternate;
+  transform-origin: 70% 80%;
+  will-change: transform;
+}
+
+@keyframes cover-visual-drift {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(-1.5%, -1%, 0) scale(1.018);
+  }
+}
+
 .pulse-dot {
   position: relative;
   display: inline-flex;
@@ -496,7 +511,8 @@ summary {
 
   .skeleton::after,
   .signal-line,
-  .pulse-dot::after {
+  .pulse-dot::after,
+  .cover-visual-drift {
     animation: none;
   }
 }

@@ -8,7 +8,7 @@ import { Badge } from "@/components/ui/badge";
 import { ButtonLink } from "@/components/ui/button";
 import { Icon } from "@/components/ui/icon";
 import SpotlightCard from "@/components/reactbits/SpotlightCard/SpotlightCard";
-import { BrandCurves } from "@/components/ui/brand-curves";
+import { CoverVisual } from "@/components/ui/cover-visual";
 
 const homeSurface = {
   "--spotlight-card-surface": "rgba(255, 255, 255, 0.82)",
@@ -112,9 +112,9 @@ export function ProductShowcase() {
             spotlightSize={300}
             className="flex min-h-[30rem] flex-col md:backdrop-blur-2xl"
           >
-            <BrandCurves
-              tone="light"
-              className="absolute -bottom-36 -right-28 hidden h-[20rem] w-[28rem] opacity-30 sm:block"
+            <CoverVisual
+              variant="corner"
+              className="absolute -bottom-32 -right-24 hidden h-[18rem] w-[18rem] opacity-25 sm:block"
             />
 
             <div className="relative flex items-center justify-between gap-4">

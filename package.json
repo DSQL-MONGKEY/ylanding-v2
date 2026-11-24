@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "data:regions": "node scripts/sync-regions.mjs",
-    "assets:brand": "node scripts/build-brand-assets.mjs"
+    "assets:brand": "node scripts/build-brand-assets.mjs",
+    "assets:cover": "node scripts/build-cover-visual.mjs"
   },
   "dependencies": {
     "maplibre-gl": "^6.19.0",

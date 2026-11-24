@@ -1,6 +1,6 @@
 import { Container } from "@/components/ui/container";
 import { ButtonLink } from "@/components/ui/button";
-import { BrandCurves } from "@/components/ui/brand-curves";
+import { CoverVisual } from "@/components/ui/cover-visual";
 
 export function CtaBand({
   title,
@@ -18,9 +18,9 @@ export function CtaBand({
       <Container>
         <div className="glass-light relative overflow-hidden rounded-[2rem] px-6 py-10 text-brand-navy sm:px-10 sm:py-12 lg:flex lg:items-center lg:justify-between lg:gap-12">
           <span className="absolute left-0 top-0 h-full w-1 bg-brand-yellow" aria-hidden="true" />
-          <BrandCurves
-            tone="light"
-            className="absolute -bottom-32 -right-24 hidden h-[20rem] w-[30rem] opacity-35 sm:block"
+          <CoverVisual
+            variant="corner"
+            className="absolute -bottom-28 -right-20 hidden h-[20rem] w-[20rem] opacity-30 sm:block"
           />
           <div className="relative max-w-2xl">
             <h2 className="text-balance text-[clamp(1.8rem,3.5vw,2.8rem)] font-semibold leading-[1.08] tracking-[-0.045em]">

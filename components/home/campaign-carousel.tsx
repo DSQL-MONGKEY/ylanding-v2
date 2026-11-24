@@ -6,7 +6,7 @@ import { cn } from "@/lib/format";
 import { Container } from "@/components/ui/container";
 import { ButtonLink } from "@/components/ui/button";
 import { Icon } from "@/components/ui/icon";
-import { BrandCurves } from "@/components/ui/brand-curves";
+import { CoverVisual } from "@/components/ui/cover-visual";
 
 const AUTOPLAY_MS = 6500;
 
@@ -222,9 +222,9 @@ export function CampaignCarousel() {
                   tones[campaign.tone]
                 )}
               >
-                <BrandCurves
-                  tone="light"
-                  className="absolute -bottom-24 -right-16 hidden h-[21rem] w-[31rem] opacity-80 @min-[34rem]:block @min-[34rem]:-bottom-28 @min-[34rem]:-right-20 @min-[34rem]:h-[25rem] @min-[34rem]:w-[38rem]"
+                <CoverVisual
+                  variant="compact"
+                  className="absolute -bottom-24 -right-20 hidden h-[20rem] w-[20rem] opacity-45 @min-[34rem]:block"
                 />
 
                 <div className="relative z-10 flex h-full w-full items-center justify-between gap-6 p-4 sm:p-6 lg:p-8">

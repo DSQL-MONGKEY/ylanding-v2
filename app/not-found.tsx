@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Logo } from "@/components/ui/logo";
 import { Tagline } from "@/components/ui/tagline";
-import { BrandCurves } from "@/components/ui/brand-curves";
+import { CoverVisual } from "@/components/ui/cover-visual";
 import { company } from "@/lib/constants";
 import { ButtonLink } from "@/components/ui/button";
 
@@ -43,7 +43,7 @@ export default function NotFound() {
 
           <div className="relative hidden lg:block">
             <div className="relative min-h-[24rem] overflow-hidden rounded-[2.25rem] border border-brand-navy/10 bg-brand-deep p-8 shadow-[0_35px_80px_-55px_rgba(31,61,99,0.35)]">
-              <BrandCurves tone="dark" className="absolute -bottom-40 -right-28 h-[25rem] w-[31rem]" />
+              <CoverVisual variant="corner" className="absolute -bottom-32 -right-24 h-[22rem] w-[22rem]" />
               <div className="relative flex min-h-[20rem] flex-col">
                 <span className="h-1 w-14 rounded-full bg-brand-yellow" aria-hidden="true" />
                 <Logo asLink={false} className="mt-12 h-auto w-[12rem] sm:w-[14rem]" eager />
