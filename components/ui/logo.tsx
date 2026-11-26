@@ -38,7 +38,7 @@ export function Logo({
 
   return (
     <Link
-      href="/"
+      href="/beranda"
       aria-label="Yellow Fiber — kembali ke beranda"
       className="inline-flex w-fit items-center rounded-lg focus-visible:outline-offset-6"
     >

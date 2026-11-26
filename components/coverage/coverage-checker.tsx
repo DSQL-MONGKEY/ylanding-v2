@@ -258,8 +258,8 @@ export function CoverageChecker({ provinces }: { provinces: ProvinceOption[] }) 
               radius={999}
               tint="#FFCC03"
               tintOpacity={1}
-              textColor="#1F3D63"
-              lineColor="#DBE8F1"
+              textColor="#0F2740"
+              lineColor="#F3F4F6"
               baseColor="#FFCC03"
               intensity={0.55}
               idleIntensity={0.25}
@@ -373,7 +373,7 @@ export function CoverageChecker({ provinces }: { provinces: ProvinceOption[] }) 
                   </p>
 
                   <Link
-                    href="/produk#paket"
+                    href="/produk"
                     className="mt-3 inline-flex min-h-10 w-full items-center justify-center gap-2 rounded-full bg-brand-yellow px-4 text-xs font-medium text-brand-navy transition-[filter] hover:brightness-95"
                   >
                     Lihat detail paket

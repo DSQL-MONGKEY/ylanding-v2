@@ -24,7 +24,7 @@ export default function NewsPage() {
         kicker="Berita & Acara"
         title="Kabar dari jaringan, dan dari orang-orang di sekitarnya."
         description="Perluasan area, kegiatan komunitas, pengumuman produk, dan catatan kecil yang membantu Anda memakai koneksi dengan lebih baik."
-        breadcrumbs={[{ label: "Beranda", href: "/" }, { label: "Berita & Acara" }]}
+        breadcrumbs={[{ label: "Beranda", href: "/beranda" }, { label: "Berita & Acara" }]}
       />
 
       <section className="bg-brand-canvas section-shell">

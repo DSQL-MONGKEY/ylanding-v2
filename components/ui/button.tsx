@@ -15,7 +15,7 @@ const variants: Record<Variant, string> = {
   outline:
     "border border-brand-navy/15 bg-white/80 text-brand-navy backdrop-blur-sm hover:border-brand-cyan/40 hover:bg-white",
   white:
-    "border border-brand-navy/15 bg-white text-brand-navy shadow-[0_10px_24px_-18px_rgba(31,61,99,0.28)] hover:bg-brand-cloud",
+    "border border-brand-navy/15 bg-white text-brand-navy shadow-[0_10px_24px_-18px_rgba(15,39,64,0.28)] hover:bg-brand-cloud",
   glass:
     "glass-control text-white hover:bg-white/15 hover:border-white/30 focus-visible:outline-brand-yellow",
   ghost: "text-brand-navy hover:bg-brand-navy/[0.06]"

@@ -9,6 +9,7 @@ const updated = new Date("2026-11-18");
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     "",
+    "/beranda",
     "/produk",
     "/promo",
     "/berita",

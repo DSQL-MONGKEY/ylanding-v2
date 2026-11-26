@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" width="1254" height="1254" fill="none">
   <defs>
     <linearGradient id="gYellowFace" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FFF3BF"/>
+      <stop offset="0" stop-color="#FFF6D3"/>
       <stop offset="0.55" stop-color="#FFCC03"/>
       <stop offset="1" stop-color="#E6B800"/>
     </linearGradient>
@@ -11,41 +11,41 @@
       <stop offset="1" stop-color="#FFCC03"/>
     </linearGradient>
     <linearGradient id="gOrange" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FF8A00"/>
-      <stop offset="0.5" stop-color="#FFA400"/>
-      <stop offset="1" stop-color="#FFC000"/>
+      <stop offset="0" stop-color="#FFCC03"/>
+      <stop offset="0.5" stop-color="#FFCC03"/>
+      <stop offset="1" stop-color="#E6B800"/>
     </linearGradient>
     <linearGradient id="gOrangeDiag" x1="0" y1="1" x2="1" y2="0">
       <stop offset="0" stop-color="#FFCC03"/>
-      <stop offset="1" stop-color="#FFA000"/>
+      <stop offset="1" stop-color="#E6B800"/>
     </linearGradient>
     <linearGradient id="gBlueLight" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#DBE8F1"/>
-      <stop offset="0.5" stop-color="#DBE8F1"/>
-      <stop offset="1" stop-color="#00ABE4"/>
+      <stop offset="0" stop-color="#F3F4F6"/>
+      <stop offset="0.5" stop-color="#F3F4F6"/>
+      <stop offset="1" stop-color="#1BABE2"/>
     </linearGradient>
     <linearGradient id="gBlueDark" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#00ABE4"/>
-      <stop offset="1" stop-color="#0142B3"/>
+      <stop offset="0" stop-color="#1BABE2"/>
+      <stop offset="1" stop-color="#0F2740"/>
     </linearGradient>
     <linearGradient id="gBlueRight" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#3D8AC9"/>
-      <stop offset="0.35" stop-color="#3D8AC9"/>
-      <stop offset="1" stop-color="#00ABE4"/>
+      <stop offset="0" stop-color="#1BABE2"/>
+      <stop offset="0.35" stop-color="#1BABE2"/>
+      <stop offset="1" stop-color="#1BABE2"/>
     </linearGradient>
     <linearGradient id="gBlueBottom" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0142B3"/>
-      <stop offset="0.55" stop-color="#00ABE4"/>
-      <stop offset="1" stop-color="#DBE8F1"/>
+      <stop offset="0" stop-color="#0F2740"/>
+      <stop offset="0.55" stop-color="#1BABE2"/>
+      <stop offset="1" stop-color="#F3F4F6"/>
     </linearGradient>
     <linearGradient id="gArcYellow" x1="1" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#E6B800" stop-opacity="0.9"/>
       <stop offset="1" stop-color="#E6B800" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="gArcBlue" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#00ABE4" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#00ABE4" stop-opacity="0.9"/>
-      <stop offset="1" stop-color="#00ABE4" stop-opacity="0"/>
+      <stop offset="0" stop-color="#1BABE2" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#1BABE2" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#1BABE2" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <g id="orbit-lines" stroke-width="1.6" stroke-linecap="round">
@@ -54,7 +54,7 @@
     <path id="orbit-yellow-low" d="M52 1254 C130 1160 230 1090 345 1062" stroke="url(#gArcYellow)"/>
     <path id="orbit-blue" d="M955 776 C1060 810 1170 860 1254 932" stroke="url(#gArcBlue)"/>
     <circle id="dot-yellow" cx="828" cy="273" r="6" fill="#E6B800"/>
-    <circle id="dot-blue" cx="1055" cy="818" r="6" fill="#00ABE4"/>
+    <circle id="dot-blue" cx="1055" cy="818" r="6" fill="#1BABE2"/>
   </g>
   <g id="ribbon-blue-top">
     <path id="blue-top-light" fill="url(#gBlueLight)"
@@ -95,7 +95,7 @@
       d="M160 1254 C350 1070 650 962 900 938 C1050 934 1170 970 1254 1005 C1200 998 1130 993 1050 995 C820 1000 600 1100 460 1254 Z"/>
     <path id="yellow-bottom-orange" fill="url(#gOrange)"
       d="M460 1254 C600 1100 820 1000 1050 995 C1130 993 1200 998 1254 1005 C1120 1006 925 1034 782 1100 C705 1150 666 1200 646 1254 Z"/>
-    <path id="orange-shadow" fill="#F98600" opacity="0.85"
+    <path id="orange-shadow" fill="#E6B800" opacity="0.85"
       d="M580 1254 C610 1190 650 1140 700 1110 C670 1160 650 1205 636 1254 Z"/>
   </g>
   <g id="highlights" stroke="#FFFFFF" stroke-linecap="round" fill="none" opacity="0.75">

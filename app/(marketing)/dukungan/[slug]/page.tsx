@@ -63,7 +63,7 @@ export default async function SupportArticlePage({
         <Container>
           <nav aria-label="Breadcrumb" className="mb-8">
             <ol className="flex flex-wrap items-center gap-2 text-sm text-brand-slate">
-              <li><Link href="/" className="transition-colors hover:text-brand-navy">Beranda</Link></li>
+              <li><Link href="/beranda" className="transition-colors hover:text-brand-navy">Beranda</Link></li>
               <li className="text-brand-navy/25" aria-hidden="true">/</li>
               <li><Link href="/dukungan" className="transition-colors hover:text-brand-navy">Dukungan</Link></li>
               <li className="text-brand-navy/25" aria-hidden="true">/</li>
@@ -163,7 +163,7 @@ export default async function SupportArticlePage({
       <CtaBand
         title="Ingin memastikan koneksi di rumah Anda?"
         description="Cek ketersediaan area dan lihat paket yang paling sesuai sebelum menghubungi tim kami."
-        primary={{ label: "Cek ketersediaan", href: "/#cek-lokasi" }}
+        primary={{ label: "Cek ketersediaan", href: "/beranda#cek-lokasi" }}
         secondary={{ label: "Lihat FAQ", href: "/faq" }}
       />
     </>

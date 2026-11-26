@@ -1,20 +1,18 @@
 import type { Metadata } from "next";
-import { addOns, businessFeatures, homePlans, installationSteps } from "@/lib/data/plans";
+import { addOns, installationSteps } from "@/lib/data/plans";
 import { formatCurrency } from "@/lib/format";
-import { PageHero } from "@/components/ui/page-hero";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { ButtonLink } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
-import { PlanCard } from "@/components/products/plan-card";
 import { AccordionItem } from "@/components/ui/accordion";
 import { CtaBand } from "@/components/ui/cta-band";
 import { Icon } from "@/components/ui/icon";
+import { ProductCarousel } from "@/components/products/product-carousel";
 
 export const metadata: Metadata = {
   title: "Produk dan paket internet",
   description:
-    "Bandingkan paket YellowFiber Home dan YellowFiber Business. Kecepatan simetris, router WiFi 6, dan proses instalasi yang jelas.",
+    "Bandingkan paket internet fiber Yellow Fiber. Kecepatan simetris, router WiFi 6, dan proses instalasi yang jelas.",
   alternates: { canonical: "/produk" }
 };
 
@@ -27,7 +25,7 @@ const productFaqs = [
   {
     question: "Apakah kecepatan benar-benar simetris?",
     answer:
-      "Ya. Paket Home dan Business menggunakan koneksi simetris, sehingga kecepatan upload mengikuti kecepatan download. Hasil aktual dapat dipengaruhi perangkat dan kondisi WiFi di rumah."
+      "Ya. Semua paket Yellow Fiber menggunakan koneksi simetris, sehingga kecepatan upload mengikuti kecepatan download. Hasil aktual dapat dipengaruhi perangkat dan kondisi WiFi di rumah."
   },
   {
     question: "Bisakah saya menambah mesh WiFi nanti?",
@@ -39,40 +37,7 @@ const productFaqs = [
 export default function ProductsPage() {
   return (
     <>
-      <PageHero
-        kicker="Produk"
-        title="Internet yang mengikuti cara Anda memakai rumah."
-        description="Kecepatan bukan satu-satunya hal yang penting. Yang kami bangun adalah koneksi simetris, perangkat yang tepat, dan proses yang tidak berbelit."
-        breadcrumbs={[{ label: "Beranda", href: "/" }, { label: "Produk" }]}
-      >
-        <div className="flex flex-wrap gap-3">
-          <ButtonLink href="/#cek-lokasi" size="md" icon="arrow-right">
-            Cek ketersediaan
-          </ButtonLink>
-          <ButtonLink href="/kontak" variant="outline" size="md">
-            Bicara dengan tim
-          </ButtonLink>
-        </div>
-      </PageHero>
-
-      <section id="home" className="scroll-mt-32 bg-brand-canvas section-shell">
-        <Container>
-          <SectionHeading
-            kicker="YellowFiber Home"
-            title="Untuk rumah yang tidak pernah benar-benar offline."
-            description="Tiga pilihan kecepatan dengan pengalaman fiber yang sama: simetris, unlimited, dan didukung router WiFi 6."
-          />
-          <div className="mt-12 grid gap-5 lg:grid-cols-3">
-            {homePlans.map((plan) => (
-              <PlanCard key={plan.id} plan={plan} />
-            ))}
-          </div>
-          <p className="mt-6 max-w-3xl text-xs leading-5 text-brand-slate">
-            Harga belum termasuk pajak. Ketersediaan paket dan add-on mengikuti hasil survei
-            jaringan di alamat Anda. Promo dapat berubah tanpa pemberitahuan sebelumnya.
-          </p>
-        </Container>
-      </section>
+      <ProductCarousel />
 
       <section className="bg-brand-canvas section-shell">
         <Container>
@@ -85,7 +50,7 @@ export default function ProductsPage() {
             {addOns.map((addon) => (
               <div
                 key={addon.name}
-                className="rounded-[1.5rem] border border-brand-navy/10 bg-white p-6 shadow-[0_20px_50px_-38px_rgba(31,61,99,0.35)]"
+                className="rounded-[1.5rem] border border-brand-navy/10 bg-white p-6 shadow-[0_20px_50px_-38px_rgba(15,39,64,0.35)]"
               >
                 <div className="flex items-start justify-between gap-4">
                   <h3 className="text-lg font-semibold tracking-[-0.03em] text-brand-navy">
@@ -125,40 +90,6 @@ export default function ProductsPage() {
         </Container>
       </section>
 
-      <section id="business" className="scroll-mt-32 bg-brand-canvas py-16 sm:py-20">
-        <Container>
-          <div className="glass-light relative overflow-hidden rounded-[2rem] p-7 sm:p-10 lg:grid lg:grid-cols-[1fr_0.9fr] lg:gap-14">
-            <span className="absolute left-0 top-0 h-full w-1 bg-brand-yellow" aria-hidden="true" />
-            <div className="relative">
-              <Badge variant="soft">YellowFiber Business</Badge>
-              <h2 className="mt-6 max-w-xl text-balance text-[clamp(2.2rem,4vw,3.6rem)] font-semibold leading-[1.02] tracking-[-0.05em] text-brand-navy">
-                Koneksi yang siap untuk operasional, bukan hanya untuk browsing.
-              </h2>
-              <p className="mt-5 max-w-xl text-sm leading-7 text-brand-slate sm:text-base">
-                Layanan bisnis Yellow Fiber sedang disiapkan. Kami membuka pendaftaran minat untuk
-                kantor kecil, kafe, studio, dan tim yang membutuhkan jalur lebih terukur.
-              </p>
-              <div className="mt-8 flex flex-wrap gap-3">
-                <ButtonLink href="/kontak" size="md" icon="arrow-right">
-                  Daftar minat
-                </ButtonLink>
-                <ButtonLink href="/#cek-lokasi" variant="outline" size="md">
-                  Cek area bisnis
-                </ButtonLink>
-              </div>
-            </div>
-            <ul className="relative mt-10 space-y-4 border-t border-brand-navy/10 pt-7 lg:mt-0 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0">
-              {businessFeatures.map((feature) => (
-                <li key={feature} className="flex items-start gap-3 text-sm leading-6 text-brand-ink">
-                  <Icon name="check" className="mt-0.5 size-4 shrink-0 text-brand-blue-strong" />
-                  {feature}
-                </li>
-              ))}
-            </ul>
-          </div>
-        </Container>
-      </section>
-
       <section className="bg-brand-canvas section-shell">
         <Container>
           <SectionHeading
@@ -178,13 +109,30 @@ export default function ProductsPage() {
               Lihat semua FAQ
             </ButtonLink>
           </div>
+          <div className="mt-14 grid gap-4 rounded-[1.5rem] border border-brand-navy/10 bg-white/60 p-6 sm:grid-cols-3 sm:p-8">
+            {[
+              ["Fiber simetris", "Upload dan download seimbang."],
+              ["Tanpa FUP", "Pemakaian wajar tanpa batas kuota."],
+              ["Support 24/7", "Tim jaringan siap membantu."]
+            ].map(([title, description]) => (
+              <div key={title} className="flex items-start gap-3">
+                <span className="mt-0.5 grid size-8 shrink-0 place-items-center rounded-full bg-brand-yellow/20 text-brand-blue-strong">
+                  <Icon name="check" className="size-4" />
+                </span>
+                <div>
+                  <p className="text-sm font-semibold text-brand-navy">{title}</p>
+                  <p className="mt-1 text-xs leading-5 text-brand-slate">{description}</p>
+                </div>
+              </div>
+            ))}
+          </div>
         </Container>
       </section>
 
       <CtaBand
         title="Belum yakin paket mana yang tepat? Mulai dari alamat Anda."
         description="Cek ketersediaan dan lihat paket yang benar-benar tersedia di area Anda. Gratis, tanpa komitmen."
-        primary={{ label: "Cek ketersediaan", href: "/#cek-lokasi" }}
+        primary={{ label: "Cek ketersediaan", href: "/beranda#cek-lokasi" }}
         secondary={{ label: "Hubungi kami", href: "/kontak" }}
       />
     </>

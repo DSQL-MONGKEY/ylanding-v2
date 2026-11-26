@@ -35,7 +35,7 @@ export default function OpenGraphImage() {
           flexDirection: "column",
           justifyContent: "space-between",
           background: "#FFFFFF",
-          color: "#1F3D63",
+          color: "#0F2740",
           padding: "64px",
           position: "relative",
           overflow: "hidden"
@@ -59,7 +59,7 @@ export default function OpenGraphImage() {
             width: "620px",
             height: "120px",
             borderRadius: "999px",
-            background: "#00ABE4",
+            background: "#1BABE2",
             transform: "rotate(-10deg)",
             right: "-170px",
             bottom: "-128px",
@@ -72,7 +72,7 @@ export default function OpenGraphImage() {
             width: "900px",
             height: "54px",
             borderRadius: "999px",
-            background: "#DBE8F1",
+            background: "#F3F4F6",
             transform: "rotate(-17deg)",
             right: "-230px",
             bottom: "34px",
@@ -98,8 +98,8 @@ export default function OpenGraphImage() {
             <div style={{ fontSize: "64px", fontWeight: 700, color: "#FFCC03" }}>Yellow Fiber</div>
           )}
           <div style={{ display: "flex", flexDirection: "column", gap: "2px", fontSize: "25px", lineHeight: 1.1 }}>
-            <span style={{ color: "#1F3D63" }}>Beyond Every</span>
-            <span style={{ color: "#3D8AC9" }}>Connection</span>
+            <span style={{ color: "#0F2740" }}>Beyond Every</span>
+            <span style={{ color: "#1BABE2" }}>Connection</span>
           </div>
           <div style={{ marginTop: "18px", fontSize: "46px", lineHeight: 1.06, letterSpacing: "-1.5px", maxWidth: "900px" }}>
             Internet rumah yang serius.

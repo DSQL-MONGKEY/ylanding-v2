@@ -9,7 +9,8 @@
     "lint": "eslint",
     "data:regions": "node scripts/sync-regions.mjs",
     "assets:brand": "node scripts/build-brand-assets.mjs",
-    "assets:cover": "node scripts/build-cover-visual.mjs"
+    "assets:cover": "node scripts/build-cover-visual.mjs",
+    "assets:hero": "node scripts/build-hero-assets.mjs"
   },
   "dependencies": {
     "maplibre-gl": "^6.19.0",

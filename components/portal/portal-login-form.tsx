@@ -26,7 +26,7 @@ export function PortalLoginForm() {
   }
 
   return (
-    <div className="rounded-[1.75rem] border border-brand-navy/10 bg-white p-6 shadow-[0_30px_80px_-50px_rgba(31,61,99,0.5)] sm:p-8">
+    <div className="rounded-[1.75rem] border border-brand-navy/10 bg-white p-6 shadow-[0_30px_80px_-50px_rgba(15,39,64,0.5)] sm:p-8">
       <div className="flex items-center justify-between gap-4">
         <div>
           <p className="text-xs font-medium text-brand-blue-strong">Portal pelanggan</p>

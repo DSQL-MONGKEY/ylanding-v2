@@ -17,7 +17,7 @@ export default function ErrorPage({
       <header className="container-page relative pt-5">
         <div className="header-glass flex h-16 items-center justify-between gap-4 rounded-full border border-brand-mist px-4 sm:px-5">
           <Logo className="h-6 w-auto sm:h-7" eager />
-          <Link href="/" className="text-xs font-medium text-brand-slate hover:text-brand-navy sm:text-sm">
+          <Link href="/beranda" className="text-xs font-medium text-brand-slate hover:text-brand-navy sm:text-sm">
             Kembali ke beranda
           </Link>
         </div>
@@ -39,7 +39,7 @@ export default function ErrorPage({
           <div className="mt-8 flex flex-wrap gap-3">
             <Button size="md" onClick={reset}>Coba lagi</Button>
             <Link
-              href="/"
+              href="/beranda"
               className="inline-flex min-h-12 items-center rounded-full border border-brand-navy/15 px-5 text-sm font-medium text-brand-navy transition-colors hover:bg-brand-cloud"
             >
               Kembali ke beranda

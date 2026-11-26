@@ -12,7 +12,7 @@ export default function NotFound() {
         <div className="header-glass flex h-16 items-center justify-between gap-4 rounded-full border border-brand-mist px-4 sm:px-5">
           <Logo className="h-6 w-auto sm:h-7" eager />
           <Link
-            href="/"
+            href="/beranda"
             className="text-xs font-medium text-brand-slate transition-colors hover:text-brand-navy sm:text-sm"
           >
             Kembali ke beranda
@@ -32,7 +32,7 @@ export default function NotFound() {
               beranda atau cek area layanan dari halaman lokasi.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <ButtonLink href="/" size="md" icon="arrow-right">
+              <ButtonLink href="/beranda" size="md" icon="arrow-right">
                 Ke beranda
               </ButtonLink>
               <ButtonLink href="/lokasi" variant="outline" size="md">
@@ -42,7 +42,7 @@ export default function NotFound() {
           </div>
 
           <div className="relative hidden lg:block">
-            <div className="relative min-h-[24rem] overflow-hidden rounded-[2.25rem] border border-brand-navy/10 bg-brand-deep p-8 shadow-[0_35px_80px_-55px_rgba(31,61,99,0.35)]">
+            <div className="relative min-h-[24rem] overflow-hidden rounded-[2.25rem] border border-brand-navy/10 bg-brand-deep p-8 shadow-[0_35px_80px_-55px_rgba(15,39,64,0.35)]">
               <CoverVisual variant="corner" className="absolute -bottom-32 -right-24 h-[22rem] w-[22rem]" />
               <div className="relative flex min-h-[20rem] flex-col">
                 <span className="h-1 w-14 rounded-full bg-brand-yellow" aria-hidden="true" />

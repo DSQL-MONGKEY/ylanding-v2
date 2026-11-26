@@ -12,14 +12,14 @@ import { CoverVisual } from "@/components/ui/cover-visual";
 
 const homeSurface = {
   "--spotlight-card-surface": "rgba(255, 255, 255, 0.82)",
-  "--spotlight-card-border": "rgba(219, 232, 241, 0.95)",
-  "--spotlight-card-shadow": "0 30px 80px -44px rgba(31, 61, 99, 0.24)"
+  "--spotlight-card-border": "rgba(226, 232, 239, 0.95)",
+  "--spotlight-card-shadow": "0 30px 80px -44px rgba(15, 39, 64, 0.24)"
 } as CSSProperties;
 
 const businessSurface = {
   "--spotlight-card-surface": "rgba(243, 244, 246, 0.86)",
-  "--spotlight-card-border": "rgba(219, 232, 241, 0.95)",
-  "--spotlight-card-shadow": "0 22px 60px -42px rgba(31, 61, 99, 0.22)"
+  "--spotlight-card-border": "rgba(226, 232, 239, 0.95)",
+  "--spotlight-card-shadow": "0 22px 60px -42px rgba(15, 39, 64, 0.22)"
 } as CSSProperties;
 
 export function ProductShowcase() {
@@ -38,7 +38,7 @@ export function ProductShowcase() {
           <SpotlightCard
             theme="light"
             style={homeSurface}
-            spotlightColor="#00ABE4"
+            spotlightColor="#1BABE2"
             intensity={0.2}
             borderGlow={0.55}
             spotlightSize={320}
@@ -91,11 +91,11 @@ export function ProductShowcase() {
             </ul>
 
             <div className="mt-auto flex flex-wrap items-center gap-3 pt-8">
-              <ButtonLink href="/produk#home" variant="primary" size="md" icon="arrow-right">
-                Lihat paket Home
+              <ButtonLink href="/produk" variant="primary" size="md" icon="arrow-right">
+                Lihat semua paket
               </ButtonLink>
               <Link
-                href="/#cek-lokasi"
+                href="/beranda#cek-lokasi"
                 className="inline-flex min-h-11 items-center rounded-full px-2 text-sm font-medium text-brand-navy underline decoration-brand-yellow decoration-2 underline-offset-4 transition-colors hover:text-brand-blue-strong"
               >
                 Cek alamat saya
@@ -106,7 +106,7 @@ export function ProductShowcase() {
           <SpotlightCard
             theme="light"
             style={businessSurface}
-            spotlightColor="#00ABE4"
+            spotlightColor="#1BABE2"
             intensity={0.16}
             borderGlow={0.5}
             spotlightSize={300}
@@ -142,8 +142,8 @@ export function ProductShowcase() {
             </ul>
 
             <div className="relative mt-auto grid gap-3 pt-8 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
-              <ButtonLink href="/produk#business" variant="outline" size="md" icon="arrow-right">
-                Pelajari Business
+              <ButtonLink href="/produk" variant="outline" size="md" icon="arrow-right">
+                Lihat semua paket
               </ButtonLink>
               <Link
                 href="/kontak"

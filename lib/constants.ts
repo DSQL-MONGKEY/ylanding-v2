@@ -19,14 +19,7 @@ export const utilityLinks = [
 ];
 
 export const mainNav = [
-  {
-    label: "Produk",
-    href: "/produk",
-    children: [
-      { label: "YellowFiber Home", href: "/produk#home" },
-      { label: "YellowFiber Business", href: "/produk#business" }
-    ]
-  },
+  { label: "Produk", href: "/produk" },
   { label: "Promo", href: "/promo" },
   { label: "Berita & Acara", href: "/berita" },
   { label: "Lokasi", href: "/lokasi" },
@@ -48,10 +41,9 @@ export const footerColumns = [
   {
     title: "Produk",
     links: [
-      { label: "YellowFiber Home", href: "/produk#home" },
-      { label: "YellowFiber Business", href: "/produk#business" },
+      { label: "Semua paket", href: "/produk" },
       { label: "Promo", href: "/promo" },
-      { label: "Cek ketersediaan", href: "/#cek-lokasi" }
+      { label: "Cek ketersediaan", href: "/beranda#cek-lokasi" }
     ]
   },
   {

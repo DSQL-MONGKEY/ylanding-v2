@@ -62,11 +62,11 @@ function CityDetail({ city }: { city: CoverageCity }) {
       </div>
 
       <div className="mt-3 flex gap-2">
-        <ButtonLink href="/produk#home" size="sm" className="flex-1">
+        <ButtonLink href="/produk" size="sm" className="flex-1">
           Lihat paket
         </ButtonLink>
         <Link
-          href="/#cek-lokasi"
+          href="/beranda#cek-lokasi"
           className="inline-flex min-h-10 flex-1 items-center justify-center rounded-full border border-brand-navy/15 px-3 text-xs font-medium text-brand-navy transition-colors hover:bg-white"
         >
           Cek alamat
@@ -258,7 +258,7 @@ export function LocationExplorer({
 
   return (
     <div className="grid gap-5 lg:grid-cols-[22rem_minmax(0,1fr)] lg:grid-rows-[auto_1fr]">
-      <div className="rounded-[1.75rem] border border-brand-navy/10 bg-white p-5 shadow-[0_24px_60px_-46px_rgba(31,61,99,0.4)] lg:col-start-1 lg:row-start-1">
+      <div className="rounded-[1.75rem] border border-brand-navy/10 bg-white p-5 shadow-[0_24px_60px_-46px_rgba(15,39,64,0.4)] lg:col-start-1 lg:row-start-1">
         <div className="flex items-center justify-between gap-3">
           <div>
             <p className="text-sm font-semibold text-brand-navy">Cari area</p>

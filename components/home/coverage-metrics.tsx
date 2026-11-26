@@ -37,7 +37,7 @@ export function CoverageMetrics() {
           }
         />
 
-        <div className="mt-14 overflow-hidden rounded-[1.75rem] border border-brand-navy/10 bg-white/60 shadow-[0_24px_70px_-55px_rgba(31,61,99,0.35)] backdrop-blur-sm">
+        <div className="mt-14 overflow-hidden rounded-[1.75rem] border border-brand-navy/10 bg-white/60 shadow-[0_24px_70px_-55px_rgba(15,39,64,0.35)] backdrop-blur-sm">
           <div className="grid lg:grid-cols-[1.12fr_1.4fr]">
             <div className="relative overflow-hidden border-b border-brand-navy/10 p-7 sm:p-9 lg:border-b-0 lg:border-r">
               <span className="absolute left-0 top-0 h-full w-1 bg-brand-yellow" aria-hidden="true" />

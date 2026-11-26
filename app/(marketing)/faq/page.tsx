@@ -36,7 +36,7 @@ export default function FaqPage() {
         kicker="FAQ"
         title="Jawaban yang bisa Anda baca sebelum menghubungi kami."
         description="Kami mengumpulkan pertanyaan yang paling sering muncul. Kalau topik Anda belum ada, Pusat Kontak tetap terbuka."
-        breadcrumbs={[{ label: "Beranda", href: "/" }, { label: "FAQ" }]}
+        breadcrumbs={[{ label: "Beranda", href: "/beranda" }, { label: "FAQ" }]}
       />
 
       <section className="bg-brand-canvas section-shell">

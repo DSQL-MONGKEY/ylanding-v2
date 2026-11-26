@@ -41,7 +41,7 @@ export default async function LegalPage({
       <Container>
         <nav aria-label="Breadcrumb" className="mb-8">
           <ol className="flex flex-wrap items-center gap-2 text-sm text-brand-slate">
-            <li><Link href="/" className="transition-colors hover:text-brand-navy">Beranda</Link></li>
+            <li><Link href="/beranda" className="transition-colors hover:text-brand-navy">Beranda</Link></li>
             <li className="text-brand-navy/25" aria-hidden="true">/</li>
             <li className="text-brand-navy">{document.title}</li>
           </ol>

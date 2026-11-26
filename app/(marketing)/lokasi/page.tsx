@@ -26,7 +26,7 @@ export default function LocationPage() {
         kicker="Lokasi"
         title="Lihat jaringan dari sisi peta."
         description="Cari area, klik titik coverage, dan lihat perkiraan homepass di kota tersebut. Peta memakai data OpenStreetMap dengan tampilan yang disederhanakan agar mudah dibaca."
-        breadcrumbs={[{ label: "Beranda", href: "/" }, { label: "Lokasi" }]}
+        breadcrumbs={[{ label: "Beranda", href: "/beranda" }, { label: "Lokasi" }]}
       >
         <div className="flex flex-wrap items-center gap-x-6 gap-y-3 text-xs text-brand-slate">
           <span className="inline-flex items-center gap-2">
@@ -70,7 +70,7 @@ export default function LocationPage() {
       <CtaBand
         title="Sudah menemukan area Anda?"
         description="Cek paket yang tersedia di kota/kabupaten pilihan dan lihat estimasi biaya bulanan."
-        primary={{ label: "Cek harga", href: "/#cek-lokasi" }}
+        primary={{ label: "Cek harga", href: "/beranda#cek-lokasi" }}
         secondary={{ label: "Lihat semua paket", href: "/produk" }}
       />
     </>

@@ -39,9 +39,9 @@ export default function PromoPage() {
         kicker="Promo"
         title="Penawaran yang masuk akal, bukan sekadar angka besar."
         description="Kami menampilkan syarat dengan jelas sejak awal. Tidak ada biaya tersembunyi, tidak ada kejutan di tagihan pertama."
-        breadcrumbs={[{ label: "Beranda", href: "/" }, { label: "Promo" }]}
+        breadcrumbs={[{ label: "Beranda", href: "/beranda" }, { label: "Promo" }]}
       >
-        <ButtonLink href="/#cek-lokasi" size="md" icon="arrow-right">
+        <ButtonLink href="/beranda#cek-lokasi" size="md" icon="arrow-right">
           Cek ketersediaan
         </ButtonLink>
       </PageHero>
@@ -62,7 +62,7 @@ export default function PromoPage() {
                 {featured.description}
               </p>
               <div className="mt-7 flex flex-wrap items-center gap-3">
-                <ButtonLink href="/#cek-lokasi" variant="white" size="md" icon="arrow-right">
+                <ButtonLink href="/beranda#cek-lokasi" variant="white" size="md" icon="arrow-right">
                   Klaim promo
                 </ButtonLink>
                 <span className="rounded-full border border-brand-deep/15 px-4 py-2 text-xs font-medium">
@@ -109,7 +109,7 @@ export default function PromoPage() {
                     {promo.code}
                   </span>
                   <Link
-                    href="/#cek-lokasi"
+                    href="/beranda#cek-lokasi"
                     className="inline-flex min-h-10 items-center gap-2 text-xs font-medium text-brand-navy transition-colors hover:text-brand-blue-strong"
                   >
                     Cek area
@@ -158,7 +158,7 @@ export default function PromoPage() {
       <CtaBand
         title="Sudah menemukan promo yang cocok?"
         description="Cek alamat Anda dulu. Setelah area terkonfirmasi, tim kami akan membantu menerapkan promo yang berlaku."
-        primary={{ label: "Cek ketersediaan", href: "/#cek-lokasi" }}
+        primary={{ label: "Cek ketersediaan", href: "/beranda#cek-lokasi" }}
         secondary={{ label: "Tanya lewat Pusat Kontak", href: "/kontak" }}
       />
     </>

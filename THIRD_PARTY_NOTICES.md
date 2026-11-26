@@ -14,6 +14,12 @@
 - Attribution is displayed in the map and footer.
 - MapLibre’s worker build is served from `public/maplibre/maplibre-gl-worker.mjs` and is part of the MapLibre GL JS distribution.
 
+## Hero photography
+
+- Sky and clouds: [Pexels photo 34771745](https://www.pexels.com/photo/bright-blue-sky-with-fluffy-white-clouds-34771745/), free to use under the [Pexels license](https://www.pexels.com/license/).
+- Jakarta skyline: [Pexels photo 14381373](https://www.pexels.com/photo/city-buildings-under-blue-sky-14381373/), free to use under the [Pexels license](https://www.pexels.com/license/).
+- Customer portrait: supplied project asset `assets/hero/woman.png`.
+
 ## React Bits
 
 Selected component source files are adapted from [React Bits](https://reactbits.dev/) by David HDev, licensed under MIT + Commons Clause. The full license text is included at [public/third-party/reactbits-license.txt](public/third-party/reactbits-license.txt).

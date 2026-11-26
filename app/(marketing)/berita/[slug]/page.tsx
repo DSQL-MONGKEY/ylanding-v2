@@ -99,7 +99,7 @@ export default async function NewsArticlePage({
           <nav aria-label="Breadcrumb" className="mb-8">
             <ol className="flex flex-wrap items-center gap-2 text-sm text-brand-slate">
               <li>
-                <Link href="/" className="transition-colors hover:text-brand-navy">Beranda</Link>
+                <Link href="/beranda" className="transition-colors hover:text-brand-navy">Beranda</Link>
               </li>
               <li className="text-brand-navy/25" aria-hidden="true">/</li>
               <li>
@@ -179,7 +179,7 @@ export default async function NewsArticlePage({
       <CtaBand
         title="Koneksi yang lebih dekat ke rumah Anda."
         description="Cek ketersediaan Yellow Fiber di alamat Anda dan lihat paket yang tersedia."
-        primary={{ label: "Cek ketersediaan", href: "/#cek-lokasi" }}
+        primary={{ label: "Cek ketersediaan", href: "/beranda#cek-lokasi" }}
         secondary={{ label: "Lihat peta jangkauan", href: "/lokasi" }}
       />
     </>

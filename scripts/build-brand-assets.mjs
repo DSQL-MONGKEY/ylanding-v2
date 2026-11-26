@@ -86,8 +86,8 @@ async function buildIcon() {
 
   const background = Buffer.from(
     `<svg width="${canvas}" height="${canvas}" viewBox="0 0 ${canvas} ${canvas}" xmlns="http://www.w3.org/2000/svg">
-      <rect width="${canvas}" height="${canvas}" rx="112" fill="#1F3D63"/>
-      <rect x="1" y="1" width="510" height="510" rx="111" fill="none" stroke="rgba(219,232,241,0.22)"/>
+      <rect width="${canvas}" height="${canvas}" rx="112" fill="#0F2740"/>
+      <rect x="1" y="1" width="510" height="510" rx="111" fill="none" stroke="rgba(226,232,239,0.22)"/>
     </svg>`
   );
 

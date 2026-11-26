@@ -55,10 +55,10 @@ function paintBrandStyle(map: MapLibreMap) {
         map.setPaintProperty(layer.id, "background-color", "#f3f4f6");
       }
       if (layer.id === "water") {
-        map.setPaintProperty(layer.id, "fill-color", "#DBE8F1");
+        map.setPaintProperty(layer.id, "fill-color", "#F3F4F6");
       }
       if (layer.id === "waterway") {
-        map.setPaintProperty(layer.id, "line-color", "#DBE8F1");
+        map.setPaintProperty(layer.id, "line-color", "#F3F4F6");
       }
       if (layer.id.startsWith("label_")) {
         map.setPaintProperty(layer.id, "text-color", "#5B6675");
@@ -150,7 +150,7 @@ export default function CoverageMapCanvas({
         type: "circle",
         source: "coverage-points",
         paint: {
-          "circle-color": "#00ABE4",
+          "circle-color": "#1BABE2",
           "circle-radius": [
             "interpolate",
             ["linear"],
@@ -180,7 +180,7 @@ export default function CoverageMapCanvas({
             250000,
             7
           ],
-          "circle-stroke-color": "#1F3D63",
+          "circle-stroke-color": "#0F2740",
           "circle-stroke-width": 1,
           "circle-stroke-opacity": 0.55,
           "circle-opacity": 0.95
@@ -193,7 +193,7 @@ export default function CoverageMapCanvas({
         source: "coverage-points",
         filter: ["==", ["get", "code"], "__none__"],
         paint: {
-          "circle-color": "#1F3D63",
+          "circle-color": "#0F2740",
           "circle-radius": [
             "interpolate",
             ["linear"],

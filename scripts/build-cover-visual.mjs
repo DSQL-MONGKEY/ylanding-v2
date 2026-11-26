@@ -5,23 +5,28 @@ const source = path.join(process.cwd(), "assets", "brand", "cover-visual.svg");
 const output = path.join(process.cwd(), "public", "brand", "cover-visual.svg");
 
 const palette = {
-  "#FFF45C": "#FFF3BF",
+  "#FFF45C": "#FFF6D3",
   "#FFD900": "#FFCC03",
   "#FFD000": "#FFCC03",
   "#FFC400": "#E6B800",
   "#FFB800": "#E6B800",
-  "#9BE6FF": "#DBE8F1",
-  "#5ED8FF": "#DBE8F1",
-  "#62D6FF": "#DBE8F1",
-  "#00C0FF": "#00ABE4",
-  "#00BEFF": "#00ABE4",
-  "#12B4F0": "#00ABE4",
-  "#20B4F4": "#00ABE4",
-  "#00AEEF": "#00ABE4",
-  "#10A8B8": "#3D8AC9",
-  "#0AA5E0": "#3D8AC9",
-  "#0A8FD6": "#0142B3",
-  "#0086D0": "#0142B3"
+  "#9BE6FF": "#F3F4F6",
+  "#5ED8FF": "#F3F4F6",
+  "#62D6FF": "#F3F4F6",
+  "#00C0FF": "#1BABE2",
+  "#00BEFF": "#1BABE2",
+  "#12B4F0": "#1BABE2",
+  "#20B4F4": "#1BABE2",
+  "#00AEEF": "#1BABE2",
+  "#10A8B8": "#1BABE2",
+  "#0AA5E0": "#1BABE2",
+  "#0A8FD6": "#0F2740",
+  "#0086D0": "#0F2740",
+  "#FF8A00": "#FFCC03",
+  "#FFA400": "#FFCC03",
+  "#FFA000": "#E6B800",
+  "#F98600": "#E6B800",
+  "#FFC000": "#E6B800"
 };
 
 let svg = await readFile(source, "utf8");

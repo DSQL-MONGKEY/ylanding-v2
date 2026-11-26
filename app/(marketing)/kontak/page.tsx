@@ -45,7 +45,7 @@ export default function ContactPage() {
         kicker="Pusat Kontak"
         title="Ada yang bisa kami bantu?"
         description="Pilih kanal yang paling nyaman. Untuk gangguan jaringan, tim teknis tersedia 24 jam. Untuk pertanyaan lain, kami merespons pada jam operasional."
-        breadcrumbs={[{ label: "Beranda", href: "/" }, { label: "Pusat Kontak" }]}
+        breadcrumbs={[{ label: "Beranda", href: "/beranda" }, { label: "Pusat Kontak" }]}
       />
 
       <section className="bg-brand-canvas section-shell">

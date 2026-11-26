@@ -14,7 +14,7 @@ const tones: Record<Campaign["tone"], string> = {
   yellow:
     "bg-[radial-gradient(circle_at_88%_34%,rgba(255,204,3,0.16),transparent_36%),linear-gradient(112deg,#FFFFFF_0%,#FFFFFF_58%,rgba(255,204,3,0.12)_100%)]",
   cyan:
-    "bg-[radial-gradient(circle_at_88%_34%,rgba(0,171,228,0.13),transparent_36%),linear-gradient(112deg,#FFFFFF_0%,#FFFFFF_52%,#DBE8F1_100%)]",
+    "bg-[radial-gradient(circle_at_88%_34%,rgba(0,171,228,0.13),transparent_36%),linear-gradient(112deg,#FFFFFF_0%,#FFFFFF_52%,#F3F4F6_100%)]",
   mist: "bg-[linear-gradient(112deg,#FFFFFF_0%,#FFFFFF_54%,#F3F4F6_100%)]"
 };
 
@@ -254,7 +254,7 @@ export function CampaignCarousel() {
                   </div>
 
                   <div className="relative hidden shrink-0 @min-[56rem]:block">
-                    <div className="flex h-28 w-36 flex-col items-center justify-center rounded-[1.35rem] border border-brand-mist bg-white/75 px-4 text-center shadow-[0_18px_40px_-28px_rgba(31,61,99,0.4)] backdrop-blur-sm">
+                    <div className="flex h-28 w-36 flex-col items-center justify-center rounded-[1.35rem] border border-brand-mist bg-white/75 px-4 text-center shadow-[0_18px_40px_-28px_rgba(15,39,64,0.4)] backdrop-blur-sm">
                       <p className="text-[2.4rem] font-semibold leading-none tracking-[-0.06em] text-brand-navy">
                         {campaign.metric}
                       </p>

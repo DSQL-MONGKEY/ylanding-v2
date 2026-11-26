@@ -11,16 +11,30 @@ import { ButtonLink } from "@/components/ui/button";
 
 export function SiteHeader() {
   const pathname = usePathname();
-  const [scrolled, setScrolled] = useState(false);
+  const [solid, setSolid] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const dialogRef = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
+    const update = () => {
+      const header = document.querySelector("header");
+      const hero = document.querySelector("[data-site-hero]");
+      const headerHeight = header?.getBoundingClientRect().height ?? 72;
+      const heroBottom = hero?.getBoundingClientRect().bottom;
+      const overHero = typeof heroBottom === "number" && heroBottom > headerHeight + 1;
+
+      setSolid(!overHero && window.scrollY > 24);
+    };
+
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+
+    return () => {
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
+  }, [pathname]);
 
   useEffect(() => {
     const dialog = dialogRef.current;
@@ -44,8 +58,10 @@ export function SiteHeader() {
     <header className="fixed inset-x-0 top-0 z-50">
       <div
         className={cn(
-          "header-glass border-b border-brand-mist transition-shadow duration-300",
-          scrolled && "shadow-[0_18px_45px_-38px_rgba(31,61,99,0.35)]"
+          "transition-[background-color,border-color,box-shadow] duration-300",
+          solid
+            ? "header-glass border-b border-brand-mist shadow-[0_18px_45px_-38px_rgba(15,39,64,0.35)]"
+            : "border-0 bg-transparent"
         )}
       >
         <div className="container-page flex h-[var(--header-height)] items-center justify-between gap-5">
@@ -91,7 +107,7 @@ export function SiteHeader() {
                     ) : null}
                   </Link>
                   <div className="invisible absolute left-0 top-full pt-3 opacity-0 transition-[opacity,visibility] duration-150 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
-                    <div className="min-w-60 rounded-2xl border border-brand-mist bg-white p-2 shadow-[0_24px_60px_-32px_rgba(31,61,99,0.4)]">
+                    <div className="min-w-60 rounded-2xl border border-brand-mist bg-white p-2 shadow-[0_24px_60px_-32px_rgba(15,39,64,0.4)]">
                       {item.children.map((child) => (
                         <Link
                           key={child.href}
@@ -123,7 +139,7 @@ export function SiteHeader() {
 
           <div className="flex items-center gap-2">
             <div className="hidden sm:block">
-              <ButtonLink href="/#cek-lokasi" size="sm" variant="primary">
+              <ButtonLink href="/beranda#cek-lokasi" size="sm" variant="primary">
                 Cek lokasi
               </ButtonLink>
             </div>
@@ -215,7 +231,7 @@ export function SiteHeader() {
               ))}
             </div>
             <ButtonLink
-              href="/#cek-lokasi"
+              href="/beranda#cek-lokasi"
               size="md"
               className="w-full"
               onClick={() => setMenuOpen(false)}

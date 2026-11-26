@@ -18,6 +18,7 @@ export type IconName =
   | "wifi"
   | "clock"
   | "signal"
+  | "bolt"
   | "play"
   | "pause";
 
@@ -71,6 +72,7 @@ const paths: Record<IconName, ReactNode> = {
     </>
   ),
   signal: <path d="M5 17v-3M9.5 17V9.5M14 17V6.5M18.5 17V4" />,
+  bolt: <path d="M13 2 5 13h6l-1 9 8-11h-6l1-9Z" />,
   play: <path d="m8 5 11 7-11 7V5Z" />,
   pause: <path d="M8 5v14M16 5v14" />
 };

@@ -17,7 +17,7 @@ export const campaigns: Campaign[] = [
     title: "Pasang baru. Bulan pertama gratis.",
     description: "Home 300 dengan instalasi gratis untuk aktivasi bulan ini.",
     note: "Berlaku hingga 30 November 2026",
-    cta: { label: "Cek ketersediaan", href: "/#cek-lokasi" },
+    cta: { label: "Cek ketersediaan", href: "/beranda#cek-lokasi" },
     metric: "300",
     metricLabel: "Mbps simetris",
     tone: "yellow"

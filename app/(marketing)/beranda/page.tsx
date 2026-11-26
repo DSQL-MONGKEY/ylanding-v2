@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Hero } from "@/components/home/hero";
 import { CoverageMetrics } from "@/components/home/coverage-metrics";
+import { AvailabilitySection } from "@/components/home/availability-section";
 import { CampaignCarousel } from "@/components/home/campaign-carousel";
 import { ProductShowcase } from "@/components/home/product-showcase";
 import { company, siteUrl } from "@/lib/constants";
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
   title: "Internet fiber untuk rumah dan bisnis",
   description:
     "Cek ketersediaan Yellow Fiber di alamat Anda. Internet fiber optik simetris dengan support 24/7 untuk rumah dan bisnis.",
-  alternates: { canonical: "/" }
+  alternates: { canonical: "/beranda" }
 };
 
 const jsonLd = {
@@ -52,6 +53,7 @@ export default function HomePage() {
       />
       <div className="relative isolate overflow-x-clip bg-brand-canvas">
         <Hero />
+        <AvailabilitySection />
         <CoverageMetrics />
       </div>
       <CampaignCarousel />

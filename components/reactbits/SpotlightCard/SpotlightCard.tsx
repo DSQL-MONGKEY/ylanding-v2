@@ -46,9 +46,9 @@ const THEMES: Record<'dark' | 'light', Palette> = {
   },
   light: {
     surface: '#ffffff',
-    border: 'rgba(219, 232, 241, 0.95)',
-    shadow: '0 1px 2px rgba(31, 61, 99, 0.04), 0 18px 40px -20px rgba(31, 61, 99, 0.14)',
-    light: '#1F3D63',
+    border: 'rgba(226, 232, 239, 0.95)',
+    shadow: '0 1px 2px rgba(15, 39, 64, 0.04), 0 18px 40px -20px rgba(15, 39, 64, 0.14)',
+    light: '#0F2740',
     fill: 0.28,
     edge: 0.7
   }

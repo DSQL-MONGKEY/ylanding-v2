@@ -22,7 +22,7 @@ export default function SupportPage() {
         kicker="Dukungan"
         title="Bantuan yang tidak membuat Anda berputar-putar."
         description="Pilih topik yang paling dekat dengan kebutuhan Anda. Kalau belum menemukan jawabannya, tim kami bisa dihubungi lewat beberapa kanal."
-        breadcrumbs={[{ label: "Beranda", href: "/" }, { label: "Dukungan" }]}
+        breadcrumbs={[{ label: "Beranda", href: "/beranda" }, { label: "Dukungan" }]}
       >
         <ButtonLink href="/kontak" size="md" icon="arrow-right">
           Hubungi Pusat Kontak
